@@ -1,0 +1,19 @@
+{
+    "klarna_installation": {
+        "column": {
+            "id": true,
+            "klarna_installation_id": true,
+            "available_markets": true,
+            "features": true,
+            "request_data": true,
+            "market": true,
+            "scope": true,
+            "store_id": true,
+            "created_at": true,
+            "updated_at": true
+        },
+        "constraint": {
+            "PRIMARY": true
+        }
+    }
+}
