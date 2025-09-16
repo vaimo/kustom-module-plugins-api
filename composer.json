@@ -7,8 +7,8 @@
     "require": {
         "php": "~7.4.0||~8.1.0||~8.2.0||~8.3.0||~8.4.0",
         "magento/framework": "^103",
-        "klarna/module-logger": "3.0.9",
-        "klarna/module-klarna-api": "1.0.4"
+        "vaimo/kustom-module-logger": "3.0.9",
+        "vaimo/kustom-module-klarna-api": "1.0.4"
     },
     "autoload": {
         "psr-4": {
