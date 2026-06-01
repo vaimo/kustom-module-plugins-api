@@ -91,15 +91,15 @@ class CleanupTest extends TestCase
             ->method('delete');
         $this->cleanup->removeEntriesOfDisabledMarkets();
     }
-    
+
     protected function setUp(): void
     {
         $mockFactory = new MockFactory($this);
-        $objectFactory = new TestObjectFactory($mockFactory);
+        $objectFactory = new TestObjectFactory('');
 
         $this->cleanup = $objectFactory->create(Cleanup::class);
         $this->dependencyMocks = $objectFactory->getDependencyMocks();
-        
+
         $this->installation = $this->createMock(Installation::class);
 
         $store = $this->createMock(Store::class);

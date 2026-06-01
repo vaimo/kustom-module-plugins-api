@@ -55,7 +55,7 @@ class SectionTest extends TestCase
     protected function setUp(): void
     {
         $mockFactory = new MockFactory($this);
-        $objectFactory = new TestObjectFactory($mockFactory);
+        $objectFactory = new TestObjectFactory('');
 
         $this->section = $objectFactory->create(Section::class);
         $this->dependencyMocks = $objectFactory->getDependencyMocks();

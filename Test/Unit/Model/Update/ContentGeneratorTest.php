@@ -62,7 +62,7 @@ class ContentGeneratorTest extends TestCase
     protected function setUp(): void
     {
         $mockFactory = new MockFactory($this);
-        $objectFactory = new TestObjectFactory($mockFactory);
+        $objectFactory = new TestObjectFactory('');
 
         $this->contentGenerator = $objectFactory->create(ContentGenerator::class);
         $this->dependencyMocks = $objectFactory->getDependencyMocks();
